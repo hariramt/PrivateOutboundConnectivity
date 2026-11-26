@@ -59,6 +59,7 @@ Private outbound connectivity gives your Azure Database for MySQL flexible serve
 - High availability, compute scaling, server restarts, and point-in-time restore are supported. After a failover, the new primary server keeps the connection. When you scale, the new compute size must also support three network interfaces.
 - During the preview, the connection carries data-in replication traffic.
 - Configure the connection in the Azure portal, or set the server's `privateOutboundSubnetResourceId` property through the REST API (API version `2025-12-30`). The Azure CLI, Azure PowerShell, and Terraform aren't supported yet.
+- When private outbound connectivity is setup for an existing server, the server needs to reboot and hence there will be downtime.
 
 ## Configure private outbound connectivity in the Azure portal
 
